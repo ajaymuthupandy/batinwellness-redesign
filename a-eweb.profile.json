@@ -1,0 +1,68 @@
+{
+  "site": "batinwellness",
+  "originalUrl": "https://batinwellness.com",
+  "originalDomain": "batinwellness.com",
+  "siteType": "single-page",
+  "industry": "wellness",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Cormorant Garamond",
+    "allowed": [
+      "Cormorant Garamond"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#470e0b",
+      "#794038"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": true,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "Dark Luxury",
+    "supporting": [
+      "Editorial / Luxury Minimalism",
+      "3D / Spatial UI"
+    ],
+    "layout": [
+      "One-Page Scrolling Design",
+      "Split-Screen Layout"
+    ],
+    "interaction": [
+      "Scroll-Triggered Animation Design",
+      "Micro-interaction-Driven UI"
+    ]
+  },
+  "notes": [
+    "User asked for 3D + interactive: WebGL lotus hero (pointer tilts the object, no cursor follower) and 3D tilt cards.",
+    "2026-12-09: user asked for the Practice section (#practice) only to hold while every step runs, then continue to the next section. Pin is limited to #practice, desktop only, pinSpacing true."
+  ]
+}
